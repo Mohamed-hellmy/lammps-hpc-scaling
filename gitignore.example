@@ -1,0 +1,65 @@
+# Example .gitignore for assignments/assignment_01/
+# Copy to ".gitignore" (in the assignment folder or the repository root).
+
+# --- LAMMPS output that must not be committed (large) ---
+dump.*
+*.dump
+*.lammpstrj
+*.xyz
+*.dcd
+*.xtc
+*.trr
+*.restart
+restart.*
+*.rst
+*.data
+log.cite
+log.lammps
+
+# --- Slurm output (the LAMMPS logs in logs/*.log are required, Slurm *.out files are optional) ---
+slurm-*.out
+logs/*.out
+
+# --- Office documents and PDFs (write the report in Markdown) ---
+*.doc
+*.docx
+*.odt
+*.rtf
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+# Save figures as PNG, or remove the next line if you need a PDF figure.
+*.pdf
+
+# --- Archives and binaries ---
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.o
+*.so
+*.a
+*.exe
+
+# --- Python ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# --- Editor and OS files ---
+.DS_Store
+Thumbs.db
+*~
+*.swp
+.vscode/
+.idea/
+
+# --- Core dumps from crashed jobs ---
+core.*
+
+# Check what you are about to commit: git status; and the largest tracked files with
+#   git ls-files -z | xargs -0 du -h | sort -h | tail
